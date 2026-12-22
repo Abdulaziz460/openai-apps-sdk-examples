@@ -8,3 +8,4 @@ onlyBuiltDependencies:
   - '@modelcontextprotocol/ext-apps'
   - '@tailwindcss/oxide'
   - esbuild
+trustLockfile: true
